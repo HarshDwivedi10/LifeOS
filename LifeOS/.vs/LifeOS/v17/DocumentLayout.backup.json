@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\models\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\models\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\models\\dtos\\auth\\forgotpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\models\\dtos\\auth\\forgotpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\models\\dtos\\auth\\adminauthrequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\models\\dtos\\auth\\adminauthrequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\controllers\\habitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\controllers\\habitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|d:\\lifeos version 7\\lifeos version 6\\lifeos\\lifeos.api\\lifeos.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4DB5D218-A25E-4D03-8E00-ADA2830F9D65}|LifeOS.API\\LifeOS.API.csproj|solutionrelative:lifeos.api\\lifeos.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Models\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "LifeOS.API\\Models\\DTOs\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T06:29:10.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ForgotPasswordRequest.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\DTOs\\Auth\\ForgotPasswordRequest.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Models\\DTOs\\Auth\\ForgotPasswordRequest.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\DTOs\\Auth\\ForgotPasswordRequest.cs",
+              "RelativeToolTip": "LifeOS.API\\Models\\DTOs\\Auth\\ForgotPasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:14:03.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Models\\User.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\User.cs",
+              "RelativeToolTip": "LifeOS.API\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:23:37.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminAuthRequests.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\DTOs\\Auth\\AdminAuthRequests.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Models\\DTOs\\Auth\\AdminAuthRequests.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Models\\DTOs\\Auth\\AdminAuthRequests.cs",
+              "RelativeToolTip": "LifeOS.API\\Models\\DTOs\\Auth\\AdminAuthRequests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:13:38.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Program.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Program.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Program.cs",
+              "RelativeToolTip": "LifeOS.API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T21:17:28.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "LifeOS.API\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwJUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T20:57:02.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "LifeOS.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T20:55:27.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HabitController.cs",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Controllers\\HabitController.cs",
+              "RelativeDocumentMoniker": "LifeOS.API\\Controllers\\HabitController.cs",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\Controllers\\HabitController.cs",
+              "RelativeToolTip": "LifeOS.API\\Controllers\\HabitController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T11:38:58.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LifeOS.API",
+              "DocumentMoniker": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\LifeOS.API.csproj",
+              "RelativeDocumentMoniker": "LifeOS.API\\LifeOS.API.csproj",
+              "ToolTip": "D:\\LifeOS Version 7\\LifeOS Version 6\\LifeOS\\LifeOS.API\\LifeOS.API.csproj",
+              "RelativeToolTip": "LifeOS.API\\LifeOS.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-27T11:25:50.033Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
